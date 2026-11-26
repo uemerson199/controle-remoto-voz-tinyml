@@ -1,0 +1,13 @@
+# dados
+numpy
+scipy
+soundfile
+edge-tts
+
+# gravacao e relatorio (comunicacao com a placa)
+pyserial
+
+# comparacao de arquiteturas
+scikit-learn
+tensorflow
+tf_keras

@@ -1,0 +1,28 @@
+# PlatformIO
+.pio/
+.vscode/
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Dados gerados pelos scripts (grandes e reproduziveis)
+mswc_download/
+ruido_download/
+tts_cache/
+dataset/
+dataset_final/
+dataset_ruidoso/
+gravacoes/
+features/
+resultados_comparacao/
+relatorios/
+contagem_candidatas.csv
+contagem_todas_palavras.csv
+
+# Sistema
+.DS_Store
+.idea/
+.ruff_cache/
